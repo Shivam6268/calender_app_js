@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday Api</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2 id="logo">Holiday Find</h2>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h3>Select Date</h3>
+            <form>
+                <input type="date">
+                <select id="selectCountry">
+                    <option defult value="IN">India</option>
+                    <option value="US">United States</option>
+                    <option value="JP">Japan</option>
+                    <option value="CN">China</option>
+                    <option value="RU">Russia</option>
+                </select>
+                <button>Search</button>
+            </form>
+        </div>
+
+        <div class="holiday-card card d-none">
+            <div>
+                <h1>country</h1>
+                <h3 id="holiday">holiday</h3>
+                <p>date</p>
+            </div>
+            <div id="timer">
+              10
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
